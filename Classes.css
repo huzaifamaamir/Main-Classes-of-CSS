@@ -1,0 +1,137 @@
+                /* Main Classes CSS File */
+                    /* Margin Classes */
+.m-1{
+    margin: 2px;
+}
+.m-2{
+    margin: 4px;
+}
+.m-3{
+    margin: 8px;
+}
+.m-4{
+    margin: 16px;
+}
+                 /* Padding Classes */
+.p-1{
+    padding: 2px;
+}
+.p-2{
+    padding: 4px;
+}
+.p-3{
+    padding: 8px;
+}
+.p-4{
+    padding: 16px;
+}
+                    /* Text Alignment Classes */
+.text-left{
+    text-align: left;
+}
+.text-center{
+    text-align: center;
+}
+.text-right{
+    text-align: right;
+}
+.text-justify{
+    text-align: justify;
+}
+                    /* Display Classes */
+.d-block{
+    display: block;
+}
+.d-inline{
+    display: inline;
+}
+.d-inline-block{
+    display: inline-block;
+}
+.d-none{
+    display: none;
+}
+                  /* Font Weight Classes */
+.font-light{
+    font-weight: 300;
+}
+.font-normal{
+    font-weight: 400;
+}
+.font-bold{
+    font-weight: 700;
+}
+.font-bolder{
+    font-weight: 900;
+}
+                     /* Background Color Classes */
+.bgc-green{
+    background-color: green;
+}          
+.bgc-red{
+    background-color: red;
+}
+.bgc-blue{
+    background-color: blue;
+}
+.bgc-yellow{
+    background-color: yellow;
+}    
+.bgc-black{
+    background-color: black;
+}
+                           /* Color Classes  */
+.c-blue{
+    color: blue;
+}
+.c-red{
+    color: red;
+}
+.c-green{
+    color: green;
+}
+.c-yellow{
+    color: yellow;
+}
+.c-black{
+    color: black;
+}  
+                    /* Border Radius Classes */    
+.br-0{
+    border-radius: 0;
+}                    
+.br-5{
+    border-radius: 5px;
+}
+.br-10{
+    border-radius: 10px;
+}
+.br-15{
+    border-radius: 15px;
+}
+                            /* Height Classes */
+.h-100{
+    height: 100px;
+}
+.h-200{
+    height: 200px;
+}
+.h-300{
+    height: 300px;
+}
+.h-400{
+    height: 400px;
+}
+                         /* Width Classes */
+.w-100{
+    width: 100px;
+}
+.w-200{
+    width: 200px;
+}
+.w-300{
+    width: 300px;
+}
+.w-400{
+    width: 400px;
+}
